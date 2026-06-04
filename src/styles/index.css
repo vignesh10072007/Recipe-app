@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.recipe-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.recipe-card h2 {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.recipe-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.recipe-card li {
+  padding: 5px;
+  border-bottom: 1px solid #ccc;
+}
+
+.recipe-card ol {
+  list-style: decimal;
+  padding: 0;
+  margin: 0;
+}
+
+.recipe-card li:last-child {
+  border-bottom: none;
+}
